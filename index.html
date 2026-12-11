@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATELIER SOLIS — Kurasi Skincare, Kosmetik & Parfum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Banner Pengumuman -->
+  <div class="top-bar">
+    <span>Brand Indonesia & Luar Negeri • Galeri Foto Geser & Varian Kecil–Besar • Gratis ongkir ≥ Rp250.000 • Kode: <strong>SOLIS10</strong></span>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" data-view="home">ATELIER<span>.</span>SOLIS</a>
+
+      <nav class="nav" id="navMenu" aria-label="Menu utama">
+        <button type="button" class="nav-tab active" data-view="home">Home</button>
+        <button type="button" class="nav-tab" data-view="products">Katalog</button>
+        <button type="button" class="nav-tab" data-view="ritual">Ritual</button>
+        <button type="button" class="nav-tab" data-view="reviews">Ulasan</button>
+        <button type="button" class="nav-tab" data-view="reference">Referensi & Bukti</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="pill-btn" id="openCartBtn" aria-label="Buka atau tutup keranjang belanja" aria-expanded="false">
+          <span>Keranjang</span>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Menu navigasi">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- KOLOM / TAMPILAN UTAMA -->
+  <main class="view-container">
+    <!-- TAMPILAN 1: HOME -->
+    <section id="view-home" class="view-panel active" aria-label="Tampilan Home">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <span class="tag">Edisi Final • Brand Indonesia & Luar Negeri</span>
+          <h1>Kilau Kulit Sehat yang <em>Tampak Alami & Elegan</em></h1>
+          <p>
+            Koleksi terkurasi dari <strong>Brand Indonesia</strong> (<em>Somethinc, Avoskin, Skintific ID, Rose All Day, Carasun, Make Over, BLP Beauty, Npure, Studio Tropik, Implora, Kahf, Mineral Botanica</em>) dan <strong>Brand Luar Negeri</strong> (<em>Charlotte Tilbury, Laneige, SK-II, Estée Lauder, MAC Cosmetics, COSRX, Paula's Choice, Rhode Skin, Sulwhasoo, Jo Malone London, Maison Margiela, Beauty of Joseon</em>), lengkap dengan foto geser, ukuran kecil–besar, dan hasil pada kulit.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-solid" id="goToProductsBtn">Jelajahi Katalog (24 Produk)</button>
+            <button type="button" class="btn btn-ghost" data-view="reference">Lihat Referensi Pabrik & Aplikasi</button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>24 Produk</strong>
+              <span>Lokal ID & Luar Negeri</span>
+            </div>
+            <div class="metric">
+              <strong>Slider + Size</strong>
+              <span>Foto geser & ukuran kecil/besar</span>
+            </div>
+            <div class="metric">
+              <strong id="heroRatingAvg">5,0 / 5</strong>
+              <span id="heroReviewCount">Dari ulasan pelanggan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img
+              src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=80"
+              alt="Hasil riasan dan perawatan kulit bercahaya natural pada kulit manusia"
+              loading="eager"
+            />
+            <div class="hero-card-float">
+              <span class="float-label">Galeri Geser & Varian Ukuran</span>
+              <strong>Geser Foto Produk & Pilih Ukuran Kecil / Besar</strong>
+              <small>Tersedia di setiap kartu katalog dan halaman detail</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promo Bundle Penarik Pelanggan -->
+      <div class="container promo-banner-box">
+        <div>
+          <span class="tag">Paket Kurasi Unggulan</span>
+          <h3>Set Skincare & Kosmetik Favorit (ID + Global)</h3>
+          <p>Masukkan <strong>Somethinc Niacinamide + Moisture Beet Serum</strong>, <strong>Carasun Solar Smart UV Protector SPF 45 PA++++</strong>, dan <strong>Charlotte Tilbury Matte Revolution Lipstick</strong> sekaligus ke keranjang.</p>
+        </div>
+        <button type="button" class="btn btn-solid" id="addBundleBtn">Masukkan Set ke Keranjang</button>
+      </div>
+
+      <div class="container home-highlights">
+        <div class="pillar-card">
+          <span class="pillar-num">01</span>
+          <h3>Foto Geser & Hasil di Kulit</h3>
+          <p>Geser foto di tiap produk untuk melihat tampilan produk, tekstur/hasil di kulit, serta <em>look</em> pemakaian.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">02</span>
+          <h3>Varian Kecil & Besar</h3>
+          <p>Pilih ukuran kecil atau besar langsung pada kartu maupun detail produk dengan penyesuaian harga otomatis.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">03</span>
+          <h3>Brand ID & Luar Negeri</h3>
+          <p>Filter cepat berdasarkan <strong>Brand Indonesia</strong> atau <strong>Brand Luar Negeri</strong> serta kategori kosmetik, <em>skincare</em>, dan parfum.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN 2: KATALOG PRODUK -->
+    <section id="view-products" class="view-panel" aria-label="Tampilan Katalog Produk" hidden>
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="tag">Katalog Produk • Brand Indonesia & Luar Negeri</span>
+            <h2>Pilihan Produk & Kosmetik</h2>
+            <p class="sub-note">Geser foto (<strong>‹</strong> / <strong>›</strong>), pilih ukuran <strong>Kecil</strong> atau <strong>Besar</strong>, lalu klik <strong>+ Keranjang</strong>, <strong>Pesan Kilat</strong>, atau <strong>Detail</strong>.</p>
+          </div>
+
+          <div class="toolbar">
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Cari somethinc, laneige, lipstik..."
+              aria-label="Cari produk"
+            />
+            <div class="origin-switch" role="group" aria-label="Filter asal brand">
+              <button type="button" class="origin-btn active" data-origin="all">Semua Brand</button>
+              <button type="button" class="origin-btn" data-origin="indo">Brand Indonesia</button>
+              <button type="button" class="origin-btn" data-origin="global">Brand Luar Negeri</button>
+            </div>
+            <div class="filters" role="tablist" aria-label="Filter kategori">
+              <button type="button" class="filter-chip active" data-category="all">Semua</button>
+              <button type="button" class="filter-chip" data-category="makeup">Kosmetik</button>
+              <button type="button" class="filter-chip" data-category="serum">Serum</button>
+              <button type="button" class="filter-chip" data-category="moisturizer">Pelembap</button>
+              <button type="button" class="filter-chip" data-category="sunscreen">SPF</button>
+              <button type="button" class="filter-chip" data-category="fragrance">Parfum</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN 3: DETAIL PRODUK & GALERI GESER -->
+    <section id="view-product-detail" class="view-panel" aria-label="Tampilan Detail Produk" hidden>
+      <div class="container">
+        <div class="detail-topbar">
+          <button type="button" class="btn btn-ghost btn-sm" id="backToProductsBtn">← Kembali ke Katalog</button>
+          <span class="tag" id="detailBreadcrumb">Detail Produk</span>
+        </div>
+
+        <div class="product-detail-layout" id="productDetailContent"></div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN 4: PEMBAYARAN (CHECKOUT) -->
+    <section id="view-checkout" class="view-panel" aria-label="Tampilan Pembayaran" hidden>
+      <div class="container">
+        <div class="detail-topbar">
+          <button type="button" class="btn btn-ghost btn-sm" id="backFromCheckoutBtn">← Kembali ke Katalog</button>
+          <span class="tag">Langkah Terakhir • Pembayaran Praktis</span>
+        </div>
+
+        <div class="checkout-layout">
+          <form class="checkout-form-card" id="checkoutForm">
+            <h2>Data Pengiriman & Pembayaran</h2>
+            <p class="sub-note">Gunakan tombol isi cepat alamat atau lengkapi data penerima untuk menerbitkan struk.</p>
+
+            <div class="quick-fill-bar">
+              <span>Isi Cepat Praktis:</span>
+              <button type="button" class="preset-chip" data-preset="rumah">Alamat Rumah</button>
+              <button type="button" class="preset-chip" data-preset="kantor">Alamat Kantor</button>
+              <button type="button" class="preset-chip" id="clearPresetBtn">Kosongkan</button>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="custName">Nama Lengkap</label>
+                <input type="text" id="custName" placeholder="Contoh: Nadia Kusuma" required />
+              </div>
+
+              <div class="form-field">
+                <label for="custPhone">Nomor WhatsApp / Telepon</label>
+                <input type="tel" id="custPhone" placeholder="Contoh: 081234567890" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="custEmail">Email (untuk salinan struk)</label>
+              <input type="email" id="custEmail" placeholder="nama@email.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="custAddress">Alamat Pengiriman Lengkap</label>
+              <textarea id="custAddress" rows="3" placeholder="Jl. Melati No. 12, Kecamatan, Kota/Kabupaten, Kode Pos" required></textarea>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="shippingCourier">Layanan Pengiriman</label>
+                <select id="shippingCourier">
+                  <option value="Reguler Express (2–3 Hari)">Reguler Express (2–3 Hari)</option>
+                  <option value="Same Day / Instan (Hari Ini)">Same Day / Instan (Hari Ini)</option>
+                  <option value="Hemat Kargo (3–5 Hari)">Hemat Kargo (3–5 Hari)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="paymentMethod">Metode Pembayaran</label>
+                <select id="paymentMethod" required>
+                  <option value="QRIS Instan (Semua E-Wallet & M-Banking)">QRIS Instan (Semua E-Wallet & M-Banking)</option>
+                  <option value="Transfer Bank Virtual Account (BCA / Mandiri / BNI)">Transfer Bank Virtual Account (BCA / Mandiri / BNI)</option>
+                  <option value="Kartu Debit / Kredit">Kartu Debit / Kredit</option>
+                  <option value="Bayar di Tempat (COD)">Bayar di Tempat (COD)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="orderNote">Catatan Pesanan (Opsional)</label>
+              <input type="text" id="orderNote" placeholder="Contoh: Bungkus kado atau titip di resepsionis" />
+            </div>
+
+            <p class="checkout-error" id="checkoutError" aria-live="polite"></p>
+            <button type="submit" class="btn btn-solid btn-block">Konfirmasi & Terbitkan Struk</button>
+          </form>
+
+          <aside class="checkout-summary-card" id="checkoutSummaryCard">
+            <h3>Ringkasan Item Terpilih</h3>
+            <div class="summary-items" id="checkoutItemsList"></div>
+
+            <div class="summary-totals">
+              <div class="summary-row">
+                <span>Subtotal Item Terpilih</span>
+                <strong id="summarySubtotal">Rp0</strong>
+              </div>
+              <div class="summary-row discount-row" id="summaryDiscountRow" hidden>
+                <span>Potongan Promo & Hemat</span>
+                <strong id="summaryDiscount">-Rp0</strong>
+              </div>
+              <div class="summary-row">
+                <span>Ongkos Kirim</span>
+                <strong id="summaryShipping">Rp15.000</strong>
+              </div>
+              <div class="summary-row grand-total">
+                <span>Total Pembayaran</span>
+                <strong id="summaryGrandTotal">Rp0</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN 5: STRUK DIGITAL -->
+    <section id="view-receipt" class="view-panel" aria-label="Tampilan Struk Pembayaran" hidden>
+      <div class="container receipt-wrapper">
+        <div class="receipt-card" id="printableReceipt">
+          <div class="receipt-header">
+            <span class="receipt-badge">LUNAS / TERKONFIRMASI</span>
+            <div class="logo">ATELIER<span>.</span>SOLIS</div>
+            <p class="receipt-subtitle">Struk Resmi Pembelian Skincare, Kosmetik & Parfum</p>
+          </div>
+
+          <div class="receipt-meta" id="receiptMeta"></div>
+
+          <div class="receipt-items-box">
+            <h4>Rincian Produk</h4>
+            <div id="receiptItemsList"></div>
+          </div>
+
+          <div class="receipt-totals" id="receiptTotals"></div>
+
+          <div class="receipt-footer-note">
+            <p>Terima kasih telah berbelanja di <strong>ATELIER SOLIS</strong>. Simpan atau cetak struk ini sebagai bukti transaksi Anda.</p>
+          </div>
+        </div>
+
+        <div class="receipt-actions no-print">
+          <button type="button" class="btn btn-solid" id="printReceiptBtn">Cetak / Simpan PDF</button>
+          <button type="button" class="btn btn-ghost" id="copyReceiptBtn">Salin Ringkasan Struk</button>
+          <button type="button" class="btn btn-ghost" id="newOrderBtn">Kembali ke Home</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN 6: RITUAL HARIAN -->
+    <section id="view-ritual" class="view-panel" aria-label="Tampilan Ritual Harian" hidden>
+      <div class="container ritual-grid">
+        <div class="ritual-photo">
+          <img
+            src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=1000&q=80"
+            alt="Tekstur krim dan perawatan kulit lembut di atas permukaan bersih"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ritual-content">
+          <span class="tag">Ritual Harian</span>
+          <h2>Urutan Pemakaian yang Seimbang</h2>
+          <p>
+            Menggabungkan perawatan kulit terarah, perlindungan sinar UV, serta sentuhan kosmetik & parfum agar hasil pada kulit tampak sehat dan modern.
+          </p>
+
+          <div class="ritual-steps">
+            <div class="r-step">
+              <span>01</span>
+              <div>
+                <strong>Rawat & Kunci Hidrasi</strong>
+                <p>Gunakan serum dan pelembap sesuai kebutuhan kulit agar tekstur terasa kenyal dan halus.</p>
+              </div>
+            </div>
+            <div class="r-step">
+              <span>02</span>
+              <div>
+                <strong>Lindungi dengan SPF</strong>
+                <p>Aplikasikan tabir surya pada pagi/siang hari agar kilau kulit terlindungi.</p>
+              </div>
+            </div>
+            <div class="r-step">
+              <span>03</span>
+              <div>
+                <strong>Sempurnakan dengan Kosmetik & Parfum</strong>
+                <p>Tambahkan riasan ringan atau wewangian pilihan untuk kesan modern yang tahan lama.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-solid" data-view="products">Belanja Produk Ritual</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN 7: ULASAN PELANGGAN -->
+    <section id="view-reviews" class="view-panel" aria-label="Tampilan Ulasan Pelanggan" hidden>
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="tag">Komunitas & Testimoni</span>
+            <h2>Ulasan Pelanggan</h2>
+            <p class="sub-note">Setiap ulasan yang dikirim akan langsung muncul di daftar dan memperbarui rata-rata rating.</p>
+          </div>
+        </div>
+
+        <div class="reviews-layout">
+          <form class="review-form-card" id="reviewForm">
+            <h3>Tulis Ulasan Baru</h3>
+            <p class="sub-note">Bagikan kesan hasil di kulit setelah memakai produk pilihan Anda.</p>
+
+            <div class="form-field">
+              <label for="reviewerName">Nama Anda</label>
+              <input type="text" id="reviewerName" placeholder="Contoh: Sinta Maharani" required />
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="reviewerProduct">Produk yang Diulas</label>
+                <select id="reviewerProduct"></select>
+              </div>
+
+              <div class="form-field">
+                <label for="reviewerRating">Rating</label>
+                <select id="reviewerRating">
+                  <option value="5">★★★★★ (5 / 5)</option>
+                  <option value="4">★★★★☆ (4 / 5)</option>
+                  <option value="3">★★★☆☆ (3 / 5)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="reviewerText">Isi Ulasan</label>
+              <textarea id="reviewerText" rows="3" placeholder="Tuliskan hasil pemakaian di kulit Anda..." required></textarea>
+            </div>
+
+            <p class="review-feedback" id="reviewFeedback" aria-live="polite"></p>
+            <button type="submit" class="btn btn-solid btn-block">Kirim Ulasan</button>
+          </form>
+
+          <div class="reviews-grid" id="reviewsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN 8: REFERENSI PABRIK & APLIKASI -->
+    <section id="view-reference" class="view-panel" aria-label="Tampilan Referensi Pabrik dan Aplikasi" hidden>
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="tag">Transparansi & Rujukan Industri</span>
+            <h2>Referensi Standar Pabrik & Aplikasi</h2>
+            <p class="sub-note">Acuan standar manufaktur kosmetik dan aplikasi pengecekan izin edar maupun komposisi bahan aktif.</p>
+          </div>
+        </div>
+
+        <div class="ref-grid">
+          <article class="ref-card">
+            <span class="ref-badge">Standar Pabrik</span>
+            <h3>CPKB (Cara Pembuatan Kosmetika yang Baik) — BPOM RI</h3>
+            <p>
+              Pedoman resmi untuk pabrik kosmetik di Indonesia agar proses produksi, sanitasi ruangan, kontrol kualitas bahan baku, pengujian <em>batch</em>, hingga pengemasan memenuhi standar keamanan edar nasional.
+            </p>
+            <small>Rujukan: Badan Pengawas Obat dan Makanan (BPOM) Republik Indonesia</small>
+          </article>
+
+          <article class="ref-card">
+            <span class="ref-badge">Standar Internasional</span>
+            <h3>ISO 22716:2007 (Cosmetics — Good Manufacturing Practices)</h3>
+            <p>
+              Standar manajemen mutu internasional khusus industri kosmetik, <em>skincare</em>, dan wewangian yang mengatur kebersihan fasilitas, ketertelusuran <em>batch</em>, dokumentasi produksi, dan penyimpanan produk jadi.
+            </p>
+            <small>Rujukan: Standar Internasional GMP Kosmetik (ISO 22716)</small>
+          </article>
+
+          <article class="ref-card">
+            <span class="ref-badge">Aplikasi Resmi Indonesia</span>
+            <h3>BPOM Mobile & Situs Cek BPOM (cekbpom.pom.go.id)</h3>
+            <p>
+              Aplikasi dan portal resmi BPOM untuk mengecek Nomor Izin Edar (NIE) produk kosmetik/skincare dengan memindai QR/barcode atau memasukkan nama produk dan nomor registrasi.
+            </p>
+            <small>Rujukan: BPOM Mobile (Google Play) & cekbpom.pom.go.id</small>
+          </article>
+
+          <article class="ref-card">
+            <span class="ref-badge">Aplikasi Analisis Bahan</span>
+            <h3>INCI Beauty & SkinCarisma</h3>
+            <p>
+              Platform dan aplikasi rujukan untuk mengurai daftar komposisi (INCI), mengecek fungsi bahan aktif, menilai potensi penyumbatan pori (<em>comedogenic</em>), serta membandingkan kecocokan formula dengan jenis kulit.
+            </p>
+            <small>Rujukan: INCI Beauty & SkinCarisma Ingredient Analyzer</small>
+          </article>
+        </div>
+
+        <div class="ref-note-box">
+          <strong>Catatan Kurasi:</strong> Katalog dan simulasi <em>checkout</em>/struk pada situs ini disusun sebagai katalog showcase interaktif dengan contoh harga, foto ilustrasi, serta rujukan standar industri dan aplikasi di atas. Sebelum membeli produk asli di toko fisik maupun <em>marketplace</em>, pastikan memeriksa nomor BPOM aktif pada kemasan melalui <strong>BPOM Mobile</strong> atau <strong>cekbpom.pom.go.id</strong>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer no-print">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="logo logo-light" data-view="home">ATELIER<span>.</span>SOLIS</a>
+        <p>
+          Kurasi skincare, kosmetik, dan parfum dari Brand Indonesia & Brand Luar Negeri lengkap dengan galeri foto geser serta pilihan ukuran kecil & besar.
+        </p>
+      </div>
+
+      <div class="footer-newsletter">
+        <h3>Info Koleksi & Promo Terbaru</h3>
+        <p>Daftar untuk menerima pembaruan produk lokal maupun luar negeri.</p>
+        <form id="newsletterForm" class="newsletter-row">
+          <input type="email" id="newsletterInput" placeholder="nama@email.com" required />
+          <button type="submit" class="btn btn-solid">Gabung</button>
+        </form>
+        <p class="newsletter-status" id="newsletterStatus" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> ATELIER SOLIS. Seluruh hak cipta dilindungi.</span>
+    </div>
+  </footer>
+
+  <!-- Overlay & Laci Keranjang Belanja -->
+  <div class="overlay no-print" id="drawerOverlay" hidden></div>
+  <aside class="drawer no-print" id="cartDrawer" aria-label="Keranjang Belanja" hidden>
+    <div class="drawer-top">
+      <h3>Keranjang Anda</h3>
+      <button type="button" class="icon-close" id="closeCartBtn" aria-label="Tutup keranjang">✕</button>
+    </div>
+
+    <div class="cart-toolbar" id="cartToolbar" hidden>
+      <label class="select-all-label">
+        <input type="checkbox" id="selectAllCheckbox" />
+        <span>Pilih Semua (<span id="selectedCountText">0</span>)</span>
+      </label>
+      <button type="button" class="mini-danger-btn" id="removeSelectedBtn">Hapus Terpilih</button>
+    </div>
+
+    <div class="drawer-list" id="cartList"></div>
+
+    <div class="promo-box">
+      <div class="promo-input-row">
+        <input type="text" id="promoCodeInput" placeholder="Kode promo (SOLIS10 / GLOW25)" aria-label="Kode promo" />
+        <button type="button" class="btn btn-sm btn-ghost" id="applyPromoBtn">Pakai</button>
+      </div>
+      <p class="promo-msg" id="promoMsg" aria-live="polite"></p>
+    </div>
+
+    <div class="drawer-bottom">
+      <div class="subtotal-line">
+        <span>Subtotal Terpilih</span>
+        <strong id="cartSubtotal">Rp0</strong>
+      </div>
+      <div class="discount-line" id="cartDiscountRow" hidden>
+        <span id="cartDiscountLabel">Diskon</span>
+        <strong id="cartDiscountVal">-Rp0</strong>
+      </div>
+      <p class="shipping-info" id="shippingInfo">Belanja Rp250.000 lagi untuk gratis ongkir.</p>
+      <button type="button" class="btn btn-solid btn-block" id="checkoutActionBtn">Lanjutkan ke Pembayaran</button>
+      <p class="checkout-feedback" id="checkoutFeedback" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <!-- Notifikasi Toast -->
+  <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
